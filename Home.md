@@ -1,1 +1,1 @@
-![欢迎加入群聊](https://github.com/LGH1996/ADGORELEASE/blob/master/groupChat.jpg)
+![欢迎加入群聊](https://dgss0.bdstatic.com/5bVWsj_p_tVS5dKfpU_Y_D3/res/r/image/2017-09-26/352f1d243122cf52462a2e6cdcb5ed6d.png)
