@@ -1,1 +1,3 @@
-![欢迎加入群聊](https://dgss0.bdstatic.com/5bVWsj_p_tVS5dKfpU_Y_D3/res/r/image/2017-09-26/352f1d243122cf52462a2e6cdcb5ed6d.png)
+华为设置运行后台运行　https://jingyan.baidu.com/article/454316ab8bada6b7a7c03aa5.html
+小米设置允许后台运行　https://jingyan.baidu.com/article/9158e000ff8a6ba2541228a1.html
+其他品牌的手机自行百度
