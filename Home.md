@@ -1,3 +1,1 @@
-Welcome to the ADGORELEASE wiki!
-# dfdgvfdgvd
-## dgdf vvvvvvvvvvvvvvvvvvvv**gfdgdfgvd**
+![欢迎加入群聊](https://github.com/LGH1996/ADGORELEASE/blob/master/groupChat.jpg)
