@@ -1,1 +1,0 @@
-![欢迎加入群聊](https://github.com/LGH1996/ADGORELEASE/blob/master/groupChat.jpg)
