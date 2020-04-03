@@ -3,3 +3,5 @@
 小米设置允许后台运行　https://jingyan.baidu.com/article/9158e000ff8a6ba2541228a1.html
 
 其他品牌的手机自行百度
+
+![QQ群](https://github.com/LGH1996/ADGORELEASE/blob/master/groupChat.jpg)
